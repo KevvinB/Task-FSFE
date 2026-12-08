@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Registration Form</title>
+</head>
+<body style="background-color: lightyellow;">
+  <h2>Employee Registration Form</h2>
+  <form>
+    <p>Employee Name: <input type="text" name="name" placeholder="Enter your name"></p>
+    <p>Password: <input type="password" name="password"></p>
+    <p>Email: <input type="email" name="email"></p>
+    <p>Mobile Number: <input type="tel" name="mobile"></p>
+    <p>Age: <input type="number" name="age" style="width: 70px;"></p>
+    <p>Date of Birth: <input type="date" name="dob"></p>
+    <p>Preferred Interview Time: <input type="time" name="interview_time"></p>
+    <p>Gender:
+      <input type="radio" name="gender" value="male"> Male
+      <input type="radio" name="gender" value="female"> Female
+    </p>
+    <p>Skills:
+      <input type="checkbox" name="skills" value="html"> HTML
+      <input type="checkbox" name="skills" value="css"> CSS
+      <input type="checkbox" name="skills" value="javascript"> JavaScript
+    </p>
+    <p>Select Department:
+      <select name="department">
+        <option value="">Select Department</option>
+        <option value="IT">IT</option>
+        <option value="HR">HR</option>
+        <option value="Finance">Finance</option>
+        <option value="Marketing">Marketing</option>
+      </select>
+    </p>
+    <p>Upload Resume: <input type="file" name="resume"></p>
+    <p>Address: <textarea name="address" rows="5" cols="40" placeholder="Enter your address"></textarea></p>
+    <p>Work Experience: <input type="range" name="experience" min="0" max="20" value="10"></p>
+    <p>LinkedIn Profile: <input type="url" name="linkedin" placeholder="Enter LinkedIn URL"></p>
+    <p>
+      <input type="submit" value="Register">
+      <input type="reset" value="reset">
+    </p>
+  </form>
+</body>
+</html>
